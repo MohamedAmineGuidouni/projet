@@ -1,0 +1,133 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal {
+    background-color: var(--color-bg-paper);
+    width: 400px;
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h3 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-text-main);
+}
+
+.header button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-text-muted);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.item:hover:not(.disabled) {
+    background-color: var(--color-bg-subtle);
+}
+
+.selected {
+    border-color: var(--color-primary);
+    background-color: #eef2ff;
+}
+
+.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: var(--color-bg-base);
+}
+
+.info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.name {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--color-text-main);
+}
+
+.matricule {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    font-family: monospace;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+}
+
+.check {
+    color: var(--color-primary);
+}
+
+.badgeOk {
+    font-size: 0.75rem;
+    color: #10b981;
+    background-color: #ecfdf5;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+}
+
+.badgeBusy {
+    font-size: 0.75rem;
+    color: #ef4444;
+    background-color: #fef2f2;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+}
+
+.confirmBtn {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--color-primary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    transition: opacity var(--transition-fast);
+}
+
+.confirmBtn:disabled {
+    background-color: var(--color-text-muted);
+    cursor: not-allowed;
+}

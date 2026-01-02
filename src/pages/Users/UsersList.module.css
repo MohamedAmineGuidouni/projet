@@ -1,0 +1,207 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.pageTitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-text-main);
+    margin-bottom: var(--space-2);
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    /* Transparent as per screenshot */
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+}
+
+.titleWrapper h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-text-main);
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: var(--color-text-secondary);
+    font-size: 0.875rem;
+}
+
+.actions {
+    display: flex;
+    gap: var(--space-4);
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.search {
+    position: relative;
+    width: 300px;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-text-muted);
+}
+
+.searchInput {
+    width: 100%;
+    padding: 12px 14px 12px 42px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    background-color: rgba(255, 255, 255, 0.5);
+    transition: all var(--transition-fast);
+}
+
+.searchInput:focus {
+    background-color: white;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.addButton {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    background: var(--gradient-primary);
+    color: white;
+    padding: 12px 24px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    box-shadow: var(--shadow-glow);
+    transition: all var(--transition-fast);
+}
+
+.addButton:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.tableCard {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    text-align: left;
+    padding: var(--space-4) var(--space-6);
+    background-color: #f8fafc;
+    color: var(--color-text-secondary);
+    font-weight: 600;
+    font-size: 0.875rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.table td {
+    padding: var(--space-4) var(--space-6);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    color: var(--color-text-main);
+    vertical-align: middle;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.table tr:hover td {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.userCell {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.userInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.userName {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.userEmail {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+}
+
+.roleBadge {
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.admin {
+    background: #fef2f2;
+    color: #ef4444;
+}
+
+.coordinator {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.auditor {
+    background: #ecfdf5;
+    color: #10b981;
+}
+
+.actionsCell {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.actionBtn {
+    padding: 6px;
+    border-radius: var(--radius-md);
+    color: var(--color-text-muted);
+    transition: all var(--transition-fast);
+}
+
+.actionBtn:hover {
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+}
+
+.deleteBtn:hover {
+    background-color: #fee2e2;
+    color: #ef4444;
+}

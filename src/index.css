@@ -1,0 +1,128 @@
+:root {
+  /* Light Theme Colors */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.5);
+  --glass-backdrop: blur(10px);
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --radius-md: 0.5rem;
+  --radius-full: 9999px;
+}
+
+[data-theme='dark'] {
+  /* High Contrast Dark Theme Colors */
+  --bg-primary: #000000;
+  /* Pure Black */
+  --bg-secondary: #000000;
+  /* Pure Black */
+  --bg-card: #000000;
+  /* Pure Black */
+
+  --text-main: #ffffff;
+  /* Pure White */
+  --text-muted: #e2e8f0;
+  /* Very light gray for muted text */
+  --border-color: #ffffff;
+  /* White borders for visibility */
+
+  /* Glassmorphism Dark - Adjusted for contrast */
+  --glass-bg: rgba(0, 0, 0, 0.9);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Global Transition for smooth theme switch */
+body,
+div,
+nav,
+header,
+aside,
+input,
+button {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-primary);
+  /* Premium Light Slate */
+  background-image:
+    linear-gradient(to right, rgba(100, 100, 100, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(100, 100, 100, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  /* Subtle grid pattern */
+  background-attachment: fixed;
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+/* Links & Buttons */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* Utility Classes */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-backdrop);
+  -webkit-backdrop-filter: var(--glass-backdrop);
+  border: var(--glass-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.text-gradient {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
